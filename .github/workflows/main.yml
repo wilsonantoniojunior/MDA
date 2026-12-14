@@ -1,0 +1,22 @@
+name: Extrair RAR
+on: workflow_dispatch
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair e apagar RAR
+        run: |
+          sudo apt-get update && sudo apt-get install -y unrar
+          unrar x img.rar
+          rm img.rar
+      - name: Guardar ficheiros extraídos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git add .
+          git commit -m "Extrai ficheiros do RAR"
+          git push
