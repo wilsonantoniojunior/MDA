@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Produtos Locais - Mercado dos Amigos</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+
+  <!-- HEADER SIMPLES -->
+  <header class="topo">
+    <div class="logo-area">
+      <img src="logo.png" alt="Logo">
+      <div>
+        <h1>Produtos Locais</h1>
+        <p class="slogan">Mercado dos Amigos</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- VOLTAR -->
+  <div class="menu-categorias">
+    <a href="index.html" class="btn-menu" style="display:inline-block; width:auto; padding:10px 20px; font-size:0.95rem;">↩️ Página Inicial</a>
+  </div>
+
+   <!-- PESQUISA -->
+  <div class="pesquisa">
+    <input 
+      type="text" 
+      id="barraPesquisa" 
+      placeholder="🔍 Procurar produto..." 
+      onkeyup="pesquisarProduto()"
+    >
+  </div>
+
+  <!-- CATEGORIAS -->
+  <div id="categorias" >
+    <div class="categorias">
+      <button onclick="filtrarCategoria('Todos')">Todos</button>
+      <button onclick="filtrarCategoria('Livros')">📚 Livros</button>
+      <button onclick="filtrarCategoria('Eletrônicos')">📱 Eletrônicos</button>
+      <button onclick="filtrarCategoria('Serviços')">💻 Serviços</button>
+      <button onclick="filtrarCategoria('Roupas')">👕 Roupas</button>
+      <button onclick="filtrarCategoria('Jogos')">🎮 Jogos</button>
+      <button onclick="filtrarCategoria('Perfumes')">👃 Perfumes</button>
+      <button onclick="filtrarCategoria('Celulares')">📲Celulares</button>
+      <button onclick="filtrarCategoria('Pc')"> 💻Para computador</button>
+      <button onclick="filtrarCategoria('Colares')"> Colares </button>
+    </div>
+    </div>
+    </div>
+  </div>
+
+  <!-- CATÁLOGO -->
+  <section id="catalogo"></section>
+
+  <!-- MODAL DETALHES -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="fechar" onclick="fecharModal()">&times;</span>
+      <img id="modal-img" alt="Produto">
+      <h2 id="modal-nome"></h2>
+      <p id="modal-estado"></p>
+      <p id="modal-preco"></p>
+      <p id="modal-descricao"></p>
+      <button id="btn-comprar">💬 Comprar no WhatsApp</button>
+      
+    </div>
+  </div>
+
+  <!-- MODAL IMAGEM -->
+  <div id="modalImagem" class="modal">
+    <div class="modal-content">
+      <span class="fechar" onclick="fecharImagem()">&times;</span>
+      <img id="imgGrande" alt="Imagem Grande">
+    </div>
+  </div>
+
+  <div class="mdagif">
+    <img src="mda.gif" alt="Mercado dos Amigos">
+  </div>
+
+  <script src="produtos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

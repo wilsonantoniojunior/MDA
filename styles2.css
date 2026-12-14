@@ -1,0 +1,29 @@
+/* Estilos complementares - a maior parte já está no styles.css */
+/* Mantido apenas para compatibilidade */
+
+.texto-motivador {
+  text-align: center;
+  padding: 20px 16px;
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.btn-partilhar {
+  margin-top: 6px;
+  width: 100%;
+  padding: 8px;
+  background: #3B82F6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-partilhar:active {
+  opacity: 0.85;
+}
