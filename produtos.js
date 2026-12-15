@@ -551,7 +551,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/colar 2.jpg",
+    img: "img/Bijuterias/Colares/colar 2.jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
@@ -560,7 +560,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/colar 3.jpg",
+    img: "img/Bijuterias/Colares/colar 3.jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
@@ -569,7 +569,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/colar 4.jpg",
+    img: "img/Bijuterias/Colares/colar 4.jpg",
     descricao: " FEMENINO,COLAR  INOX",
     categoria: "Colares"
   },
@@ -578,7 +578,7 @@ const itens = [
     nome: "CONJUNTO INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/conjunto.jpg",
+    img: "img/Bijuterias/Colares/conjunto.jpg",
     descricao: "CONJUNTO FEMININO, FIO E MASCOTE",
     categoria: "Colares"
   },
@@ -587,7 +587,7 @@ const itens = [
     nome: "CONJUNTO INOX",
     preco: "420 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/conjunto 2.jpg",
+    img: "img/Bijuterias/Colares/conjunto 2.jpg",
     descricao: "CONJUNTO FEMININO, FIO E MASCOTE",
     categoria: "Colares"
   },
@@ -596,7 +596,7 @@ const itens = [
     nome: "CONJUNTO INOX",
     preco: "420 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/conjunto 3.jpg",
+    img: "img/Bijuterias/Colares/conjunto 3.jpg",
     descricao: "CONJUNTO MASCULINO, FIO E MASCOTE",
     categoria: "Colares"
   },
@@ -605,7 +605,7 @@ const itens = [
     nome: "CONJUNTO INOX",
     preco: "420 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/conjunto 4.jpg",
+    img: "img/Bijuterias/Colares/conjunto 4.jpg",
     descricao: "CONJUNTO FEMENINO, FIO E MASCOTE",
     categoria: "Colares"
   },
@@ -614,7 +614,7 @@ const itens = [
     nome: "MASCOTE INOX",
     preco: "250 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/mascote.jpg",
+    img: "img/Bijuterias/Colares/mascote.jpg",
     descricao: "MASCOTE FEMENINO.",
     categoria: "Colares"
   },
@@ -622,8 +622,16 @@ const itens = [
     nome: "PESCOTE INOX",
     preco: "250 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/colares/pescote.jpg",
+    img: "img/Bijuterias/Colares/pescote.jpg",
     descricao: "PESCOTE FEMENINO.",
+    categoria: "Colares"
+  },   
+{
+    nome: "ANÉIS INOX",
+    preco: "250 MZN",
+    estado: "NOVO",
+    img: "img/Bijuterias/Colares/anel.jpg",
+    descricao: "ANÉIS DOURADOS INOX.",
     categoria: "Colares"
   },
 
