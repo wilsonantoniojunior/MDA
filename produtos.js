@@ -628,7 +628,7 @@ const itens = [
   },   
 {
     nome: "ANÉIS INOX",
-    preco: "400 MZN/UNIDADE",
+    preco: "300 MZN/UNIDADE",
     estado: "NOVO",
     img: "img/Bijuterias/Colares/Anel.jpg",
     descricao: "ANÉIS DOURADOS INOX.",
