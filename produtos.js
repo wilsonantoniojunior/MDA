@@ -513,7 +513,7 @@ const itens = [
     nome: "JOYSTICK PS4",
     preco: "1000 MZN",
     estado: "NOVO",
-    img: "img/jogos/Joystick/joystick de ps4.jpg",
+    img: "img/Jogos/Joystick/joystick de ps4.jpg",
     descricao: "CONTROLE COMPATIVEL COM PS4 , ANDROID E IOS.",
     categoria: "Jogos"
   },
@@ -522,7 +522,7 @@ const itens = [
     nome: "JOYSTICK PS3",
     preco: "750MZN",
     estado: "NOVO",
-    img: "img/jogos/Joystick/joystick de ps3.jpg",
+    img: "img/Jogos/Joystick/joystick de ps3.jpg",
     descricao: "CONTROLE COMPATIVEL COM PS3, ANDROID.",
     categoria: "Jogos"
   },
@@ -531,7 +531,7 @@ const itens = [
     nome: "JOYSTICK PARA PC",
     preco: "600 MZN",
     estado: "NOVO",
-    img: "img/jogos/Joystick/joystick transparente de pc.jpg",
+    img: "img/Jogos/Joystick/joystick transparente de pc.jpg",
     descricao: "CONTROLE DUPLO DE PC, TRANSPARENTE.",
     categoria: "Jogos"
   },
