@@ -551,7 +551,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/Colares/colar 2.jpg",
+    img: "img/Bijuterias/Colares/Colar 2.jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
@@ -560,7 +560,7 @@ const itens = [
     nome: "COLAR INOX",
     preco: "350 MZN",
     estado: "NOVO",
-    img: "img/Bijuterias/Colares/colar 3.jpg",
+    img: "img/Bijuterias/Colares/Colar 3.jpg",
     descricao: "FEMENINO,COLAR INOX",
     categoria: "Colares"
   },
@@ -628,9 +628,9 @@ const itens = [
   },   
 {
     nome: "ANÉIS INOX",
-    preco: "250 MZN",
+    preco: "400 MZN/UNIDADE",
     estado: "NOVO",
-    img: "img/Bijuterias/Colares/anel.jpg",
+    img: "img/Bijuterias/Colares/Anel.jpg",
     descricao: "ANÉIS DOURADOS INOX.",
     categoria: "Colares"
   },
