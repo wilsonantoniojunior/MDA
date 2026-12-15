@@ -140,7 +140,7 @@ const itens = [
 
 {
     nome: "SAMSUNG GALAXY a17",
-    preco: "13 900 MZN",
+    preco: "14 900 MZN",
     estado: "NOVO",
     img: "img/Celulares/Samsung/Samsung a17.jpg",
     descricao: "4GB DE RAM/128 DE ARMAZENAMENTO, 50mp CAMERA.",
