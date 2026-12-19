@@ -112,6 +112,15 @@ const itens = [
   },
 //lista de samsung 
 {
+    nome: "SAMSUNG GALAXY a04",
+    preco: "3 500 MZN",
+    estado: "USADO- EM EXCENTE ESTADO",
+    img: "img/Celulares/Samsung/samsung a04.jpg",
+    descricao: "3GB DE RAM/32 DE ARMAZENAMENTO, TUDO A FUNCIONAR, COM POEIRA NA CAMERA FRONTAL.",
+    categoria: "Celulares"
+  },
+
+{
     nome: "SAMSUNG GALAXY a07",
     preco: "10 000 MZN",
     estado: "NOVO",
